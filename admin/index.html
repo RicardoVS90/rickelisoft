@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel · rickelisoft.com</title>
+<link rel="icon" href="/img/favicon.png">
+<style>
+:root{--az:#0f3d4a;--az2:#16535f;--co:#ff7a59;--fondo:#f3f1ec;--borde:#ddd6c8;--tx:#1d2a2d;--gris:#5d6b70;--ok:#1f8a4c;--mal:#c0392b}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--fondo);display:flex;flex-direction:column}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--az2)}
+.top{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--az);color:#fff;flex-wrap:wrap}
+.top h1{font-size:16px;margin:0 8px 0 0;font-weight:700}
+.top .estado{font-size:13px;opacity:.9;flex:1;min-width:160px}
+.top .estado b{color:#ffd2c4}
+.top button{border:0;border-radius:8px;padding:7px 12px;cursor:pointer;background:rgba(255,255,255,.12);color:#fff}
+.top button:hover{background:rgba(255,255,255,.22)}
+.top button.publicar{background:var(--co);color:#20140f;font-weight:700}
+.top button.publicar:disabled{opacity:.5;cursor:default}
+.app{flex:1;display:flex;min-height:0}
+.editor{width:min(560px,48vw);display:flex;flex-direction:column;border-right:1px solid var(--borde);background:#fbfaf7;min-height:0}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;padding:8px;border-bottom:1px solid var(--borde);background:#fff}
+.tabs button{border:1px solid var(--borde);background:#fff;border-radius:999px;padding:5px 11px;cursor:pointer;font-size:13px}
+.tabs button.activo{background:var(--az);border-color:var(--az);color:#fff}
+.panel{flex:1;overflow:auto;padding:14px 14px 80px}
+.vista{flex:1;display:flex;flex-direction:column;min-width:0;background:#e7e3da}
+.vista .barra{display:flex;gap:6px;align-items:center;padding:6px 10px;font-size:13px;color:var(--gris)}
+.vista .barra button{border:1px solid var(--borde);background:#fff;border-radius:6px;padding:3px 9px;cursor:pointer}
+.vista .barra button.activo{background:var(--az);color:#fff;border-color:var(--az)}
+.marco{flex:1;display:flex;justify-content:center;overflow:auto;padding:0 10px 10px}
+.marco iframe{border:0;background:#fff;width:100%;height:100%;box-shadow:0 2px 14px rgba(0,0,0,.15);border-radius:6px}
+
+h2{font-size:17px;margin:4px 0 10px}
+h3{font-size:14px;margin:14px 0 6px;color:var(--az)}
+.ayuda{color:var(--gris);font-size:12.5px;margin:-2px 0 10px}
+label.c{display:block;margin:0 0 10px}
+label.c>span{display:block;font-size:12.5px;font-weight:600;color:var(--gris);margin-bottom:3px}
+label.c input[type=text],label.c input[type=url],label.c input[type=number],label.c textarea,label.c select{width:100%;padding:7px 9px;border:1px solid var(--borde);border-radius:8px;background:#fff}
+label.c textarea{min-height:70px;resize:vertical}
+label.chk{display:flex;align-items:center;gap:7px;margin:0 0 10px;cursor:pointer}
+.fila{display:flex;gap:10px;flex-wrap:wrap}.fila>*{flex:1 1 160px}
+.color{display:flex;align-items:center;gap:8px}
+.color input[type=color]{width:42px;height:34px;padding:0;border:1px solid var(--borde);border-radius:8px;background:#fff;flex:none}
+.color input[type=text]{flex:1}
+.img-campo{display:flex;gap:8px;align-items:center}
+.img-campo .mini{width:64px;height:44px;border-radius:6px;border:1px solid var(--borde);background:#eee center/cover no-repeat;flex:none}
+.img-campo input{flex:1;min-width:0}
+.btn{border:1px solid var(--borde);background:#fff;border-radius:8px;padding:6px 11px;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:#b9b09c}
+.btn.pri{background:var(--az);border-color:var(--az);color:#fff}
+.btn.peligro{color:var(--mal)}
+.btn.chico{padding:3px 8px;font-size:12.5px}
+details.item{border:1px solid var(--borde);border-radius:10px;background:#fff;margin:0 0 8px}
+details.item>summary{list-style:none;display:flex;align-items:center;gap:6px;padding:8px 10px;cursor:pointer}
+details.item>summary::-webkit-details-marker{display:none}
+details.item>summary .tit{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+details.item>summary .tit small{font-weight:400;color:var(--gris);margin-left:6px}
+details.item>summary .ico{border:0;background:none;cursor:pointer;padding:2px 6px;border-radius:6px;font-size:14px;color:var(--gris)}
+details.item>summary .ico:hover{background:#f0ece3;color:var(--tx)}
+details.item>.cuerpo{padding:4px 12px 12px;border-top:1px solid #eee}
+details.item.oculta>summary .tit{opacity:.45;text-decoration:line-through}
+details.sub{background:#fbfaf7}
+.agregar{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 14px}
+.aviso{padding:10px 12px;border-radius:10px;background:#fff6df;border:1px solid #f0d48a;margin:0 0 12px}
+.aviso.mal{background:#fdecea;border-color:#f1b0a8}
+.aviso.ok{background:#e8f6ee;border-color:#a8d9bb}
+.modal{position:fixed;inset:0;background:rgba(10,20,25,.45);display:grid;place-items:center;z-index:50;padding:16px}
+.modal .caja{background:#fff;border-radius:14px;max-width:640px;width:100%;max-height:86vh;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal .caja>header{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #eee}
+.modal .caja>header h2{margin:0}
+.modal .caja>.cont{padding:14px 16px;overflow:auto}
+.modal .caja>footer{padding:10px 16px;border-top:1px solid #eee;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.repo{display:flex;gap:10px;align-items:flex-start;padding:9px 6px;border-bottom:1px solid #f0ece3}
+.repo .n{flex:1}
+.repo .n b{display:block}
+.repo .n small{color:var(--gris)}
+.archivos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.archivo{border:1px solid var(--borde);border-radius:10px;background:#fff;overflow:hidden;font-size:12px;cursor:default}
+.archivo .vis{aspect-ratio:4/3;background:#eee center/contain no-repeat;display:grid;place-items:center;font-size:28px}
+.archivo .r{padding:5px 7px;word-break:break-all}
+.archivo.elegible{cursor:pointer}.archivo.elegible:hover{outline:2px solid var(--co)}
+.log{font:12.5px/1.5 ui-monospace,monospace;background:#f6f4ef;border-radius:8px;padding:8px 10px;white-space:pre-wrap;max-height:220px;overflow:auto}
+.cargando{padding:40px;text-align:center;color:var(--gris)}
+@media (max-width:900px){
+  .app{flex-direction:column}
+  .editor{width:100%;height:58vh;border-right:0;border-bottom:1px solid var(--borde)}
+  .vista{height:42vh}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>Panel · rickelisoft.com</h1>
+  <span class="estado" id="estado">Cargando…</span>
+  <button id="bDescartar" title="Volver a lo que está publicado">Descartar cambios</button>
+  <a href="/" target="_blank" rel="noopener"><button>Ver sitio ↗</button></a>
+  <button class="publicar" id="bPublicar" disabled>Publicar</button>
+</div>
+<div class="app">
+  <div class="editor">
+    <nav class="tabs" id="tabs"></nav>
+    <div class="panel" id="panel"><div class="cargando">Cargando el sitio…</div></div>
+  </div>
+  <div class="vista">
+    <div class="barra">Vista previa
+      <button id="vPc" class="activo">PC</button><button id="vCel">Celular</button>
+      <span style="flex:1"></span><span id="vInfo"></span>
+    </div>
+    <div class="marco" id="marco"><iframe id="previa" title="Vista previa"></iframe></div>
+  </div>
+</div>
+<script type="module" src="/admin/panel.js"></script>
+</body>
+</html>

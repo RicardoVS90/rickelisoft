@@ -1,0 +1,523 @@
+{
+ "version": 1,
+ "meta": {
+  "titulo": "Rickelisoft · Apps, estudios y libros bíblicos gratis",
+  "descripcion": "Apps, estudios bíblicos interactivos, lecciones de Escuela Sabática y libros. Todo gratis y en un solo lugar.",
+  "ogTitulo": "Apps, estudios y libros bíblicos",
+  "ogDescripcion": "Juegos bíblicos, estudios interactivos, lecciones de Escuela Sabática y libros. Todo en un solo lugar, gratis.",
+  "ogImagen": "https://rickelisoft.com/portada.jpg?v=5",
+  "url": "https://rickelisoft.com/",
+  "favicon": "/img/favicon.png",
+  "idioma": "es"
+ },
+ "diseno": {
+  "colores": {
+   "navy": "#0f3d4a",
+   "navy2": "#16535f",
+   "gold": "#ff7a59",
+   "gold2": "#ffb59c",
+   "paper": "#f6efe6",
+   "card": "#ffffff",
+   "ink": "#172427",
+   "muted": "#56646a",
+   "line": "#e6dacb",
+   "tagTexto": "#a33a20",
+   "tagFondo": "#ffe6dc"
+  },
+  "fuentes": {
+   "titulo": "Unbounded",
+   "texto": "Lexend",
+   "cita": "Fraunces"
+  },
+  "redondeo": 18,
+  "anchoMaximo": 1140,
+  "animaciones": {
+   "particulas": true,
+   "aparecer": true,
+   "contadores": true,
+   "inclinacion": true
+  }
+ },
+ "cabecera": {
+  "titulo": "Apps, estudios y libros para",
+  "resaltado": "crecer en la Palabra",
+  "texto": "Juegos bíblicos para chicos, estudios interactivos, lecciones de Escuela Sabática y libros, todo en un solo lugar. Gratis, y la mayoría funciona también sin conexión.",
+  "imagen": "/cabecera.jpg",
+  "versiculo": true,
+  "estadisticas": {
+   "mostrar": true,
+   "apps": "apps y estudios",
+   "libros": "libros",
+   "extraValor": "100%",
+   "extraTexto": "gratis"
+  },
+  "luz": {
+   "x": 0.685,
+   "y": 0.4,
+   "ancho": 0.17,
+   "anchoImagen": 1344,
+   "altoImagen": 756
+  }
+ },
+ "versiculos": {
+  "version": "RVR1960",
+  "etiqueta": "Versículo del día",
+  "lista": [
+   {
+    "texto": "Lámpara es a mis pies tu palabra, y lumbrera a mi camino.",
+    "cita": "Salmos 119:105"
+   },
+   {
+    "texto": "Todo lo puedo en Cristo que me fortalece.",
+    "cita": "Filipenses 4:13"
+   },
+   {
+    "texto": "Jehová es mi pastor; nada me faltará.",
+    "cita": "Salmos 23:1"
+   },
+   {
+    "texto": "Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia.",
+    "cita": "Proverbios 3:5"
+   },
+   {
+    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+    "cita": "Josué 1:9"
+   },
+   {
+    "texto": "Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.",
+    "cita": "Mateo 11:28"
+   },
+   {
+    "texto": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.",
+    "cita": "Salmos 46:1"
+   },
+   {
+    "texto": "El que no ama, no ha conocido a Dios; porque Dios es amor.",
+    "cita": "1 Juan 4:8"
+   },
+   {
+    "texto": "Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí.",
+    "cita": "Juan 14:6"
+   },
+   {
+    "texto": "Encomienda a Jehová tu camino, y confía en él; y él hará.",
+    "cita": "Salmos 37:5"
+   },
+   {
+    "texto": "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
+    "cita": "Mateo 6:33"
+   },
+   {
+    "texto": "Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+    "cita": "Salmos 121:2"
+   },
+   {
+    "texto": "Pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
+    "cita": "Isaías 40:31"
+   },
+   {
+    "texto": "Y si me fuere y os preparare lugar, vendré otra vez, y os tomaré a mí mismo, para que donde yo estoy, vosotros también estéis.",
+    "cita": "Juan 14:3"
+   },
+   {
+    "texto": "Acuérdate del día de reposo para santificarlo.",
+    "cita": "Éxodo 20:8"
+   },
+   {
+    "texto": "Jehová es mi luz y mi salvación; ¿de quién temeré?",
+    "cita": "Salmos 27:1"
+   },
+   {
+    "texto": "Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él.",
+    "cita": "Proverbios 22:6"
+   },
+   {
+    "texto": "Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos.",
+    "cita": "Mateo 5:16"
+   },
+   {
+    "texto": "Este es el día que hizo Jehová; nos gozaremos y alegraremos en él.",
+    "cita": "Salmos 118:24"
+   },
+   {
+    "texto": "Nuevas son cada mañana; grande es tu fidelidad.",
+    "cita": "Lamentaciones 3:23"
+   },
+   {
+    "texto": "Jesucristo es el mismo ayer, y hoy, y por los siglos.",
+    "cita": "Hebreos 13:8"
+   },
+   {
+    "texto": "Acercaos a Dios, y él se acercará a vosotros.",
+    "cita": "Santiago 4:8"
+   },
+   {
+    "texto": "Gustad, y ved que es bueno Jehová; dichoso el hombre que confía en él.",
+    "cita": "Salmos 34:8"
+   },
+   {
+    "texto": "Echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros.",
+    "cita": "1 Pedro 5:7"
+   },
+   {
+    "texto": "No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo.",
+    "cita": "Isaías 41:10"
+   },
+   {
+    "texto": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+    "cita": "Juan 3:16"
+   },
+   {
+    "texto": "Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien.",
+    "cita": "Romanos 8:28"
+   },
+   {
+    "texto": "Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia.",
+    "cita": "2 Timoteo 3:16"
+   },
+   {
+    "texto": "He aquí yo vengo pronto, y mi galardón conmigo.",
+    "cita": "Apocalipsis 22:12"
+   },
+   {
+    "texto": "Porque la paga del pecado es muerte, mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.",
+    "cita": "Romanos 6:23"
+   },
+   {
+    "texto": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal.",
+    "cita": "Jeremías 29:11"
+   }
+  ]
+ },
+ "buscador": {
+  "mostrar": true,
+  "placeholder": "Buscar…",
+  "todo": "Todo",
+  "vacio": "No encontré nada con esa búsqueda."
+ },
+ "secciones": [
+  {
+   "id": "apps",
+   "tipo": "catalogo",
+   "visible": true,
+   "enFiltros": true,
+   "titulo": "Apps y juegos",
+   "desc": "Para usar en el celular, en la iglesia o en casa.",
+   "items": [
+    {
+     "titulo": "Arca de Juegos Bíblicos",
+     "tag": "Niños · Android y web",
+     "desc": "Aprendé la Biblia jugando: libros de la Biblia, Diez Mandamientos, versículos, duelos en vivo y desafíos con amigos. Para Aventureros y Conquistadores. Gratis y sin anuncios.",
+     "img": "https://ricardovs90.github.io/arca/iconos/compartir.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Jugar en la web",
+       "url": "https://ricardovs90.github.io/arca/"
+      },
+      {
+       "texto": "Descargar en Android",
+       "url": "https://ricardovs90.github.io/arca-juegos-biblicos/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "Votador Interactivo",
+     "tag": "Iglesia · Web",
+     "desc": "Votación secreta desde el celular para juntas de nombramiento: el organizador carga los nombres, comparte un código y se ve el conteo en vivo.",
+     "img": "https://ricardovs90.github.io/votador-interactivo/portada.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/votador-interactivo/"
+      }
+     ],
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "estudios",
+   "tipo": "catalogo",
+   "visible": true,
+   "enFiltros": true,
+   "titulo": "Estudios bíblicos",
+   "desc": "Tocá cada cita y leé el versículo al instante.",
+   "items": [
+    {
+     "titulo": "Escrito Está",
+     "tag": "Estudios bíblicos · Web",
+     "desc": "Estudio interactivo de las 28 creencias fundamentales a la luz de la Biblia. Funciona sin conexión.",
+     "img": "https://ricardovs90.github.io/escrito-esta/img/portada-compartir.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/escrito-esta/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "En la mira de la verdad",
+     "tag": "Estudios bíblicos · Web",
+     "desc": "Guía interactiva «Textos difíciles de la Biblia» del Prof. Leandro Quadros, en 10 lecciones, con las 649 citas desplegables.",
+     "img": "https://ricardovs90.github.io/en-la-mira-de-la-verdad/portada-compartir.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/en-la-mira-de-la-verdad/"
+      }
+     ],
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "lecciones",
+   "tipo": "catalogo",
+   "visible": true,
+   "enFiltros": true,
+   "titulo": "Lecciones interactivas",
+   "desc": "Escuela Sabática para cada edad.",
+   "items": [
+    {
+     "titulo": "Escuela Sabática Adultos",
+     "tag": "Adultos · Web",
+     "desc": "La lección trimestral con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
+     "img": "/escuela-sabatica-portada.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/escuela-sabatica/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "InVerso",
+     "tag": "Jóvenes · Web",
+     "desc": "Los 7 días de cada lección con versículos vivos, juegos y resumen al final.",
+     "img": "https://ricardovs90.github.io/Inverso-Interactivo/portada.png",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/Inverso-Interactivo/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "Juveniles",
+     "tag": "Juveniles · Web",
+     "desc": "Las lecciones con versículos, juegos y trivias.",
+     "img": "https://ricardovs90.github.io/leccion-juveniles/og-image.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/leccion-juveniles/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "Intermedios",
+     "tag": "Niños · Web",
+     "desc": "Historias ilustradas con escenas para tocar, juegos del versículo y preguntas.",
+     "img": "https://ricardovs90.github.io/leccion-Intermedios/img/escena-3-pesebre.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/leccion-Intermedios/"
+      }
+     ],
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "libros",
+   "tipo": "libros",
+   "visible": true,
+   "enFiltros": true,
+   "titulo": "Libros",
+   "desc": "Estudios y devocionales para leer o descargar. También están en la app BookTube7.",
+   "biblioteca": {
+    "usar": true,
+    "url": "https://ricardovs90.github.io/booktube7-biblioteca/",
+    "autor": "Ricardo Vera"
+   },
+   "items": [],
+   "respaldo": [
+    {
+     "titulo": "Daniel: Profecía y Cumplimiento",
+     "subtitulo": "Guía Didáctica de Estudio Profético",
+     "archivo": "libros/daniel-profecia-y-cumplimiento/Daniel_Profecia_y_Cumplimiento.pdf",
+     "portada": "libros/daniel-profecia-y-cumplimiento/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "Firmeza en la Tormenta",
+     "subtitulo": "La verdad presente frente al cuestionamiento del siglo XXI",
+     "archivo": "libros/firmeza-en-la-tormenta/Firmeza_en_la_Tormenta.pdf",
+     "portada": "libros/firmeza-en-la-tormenta/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "Firmeza en lo Cotidiano",
+     "subtitulo": "Fe adventista para la vida real · Volumen 2",
+     "archivo": "libros/firmeza-en-lo-cotidiano/Firmeza_en_lo_Cotidiano.pdf",
+     "portada": "libros/firmeza-en-lo-cotidiano/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "El Renuevo",
+     "subtitulo": "Dos profetas, una esperanza · Volumen 1",
+     "archivo": "libros/el-renuevo/El_Renuevo.pdf",
+     "portada": "libros/el-renuevo/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "Vestiduras limpias",
+     "subtitulo": "Dos profetas, una esperanza · Volumen 2",
+     "archivo": "libros/vestiduras-limpias/Vestiduras_limpias.pdf",
+     "portada": "libros/vestiduras-limpias/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "Un remanente volverá",
+     "subtitulo": "Dos profetas, una esperanza · Volumen 3",
+     "archivo": "libros/un-remanente-volvera/Un_remanente_volvera.pdf",
+     "portada": "libros/un-remanente-volvera/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "Aquel día",
+     "subtitulo": "Dos profetas, una esperanza · Volumen 4",
+     "archivo": "libros/aquel-dia/Aquel_dia.pdf",
+     "portada": "libros/aquel-dia/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "El Maestro, una noche y dos caminos",
+     "subtitulo": "Arrepentimiento, y cuando el remordimiento se disfraza de arrepentimiento",
+     "archivo": "libros/el-maestro-una-noche-y-dos-caminos/El_Maestro_una_noche_y_dos_caminos.pdf",
+     "portada": "libros/el-maestro-una-noche-y-dos-caminos/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "Sin saber a dónde iba",
+     "subtitulo": "Abraham, el amigo de Dios",
+     "archivo": "libros/sin-saber-a-donde-iba/Sin_saber_a_donde_iba.pdf",
+     "portada": "libros/sin-saber-a-donde-iba/portada.jpg",
+     "formato": "pdf"
+    },
+    {
+     "titulo": "Sepulcros Blanqueados",
+     "subtitulo": "Las advertencias de Jesús a los líderes de su tiempo y al creyente de hoy",
+     "archivo": "libros/sepulcros-blanqueados/Sepulcros_Blanqueados.pdf",
+     "portada": "libros/sepulcros-blanqueados/portada.jpg",
+     "formato": "pdf"
+    }
+   ]
+  },
+  {
+   "id": "halcones",
+   "tipo": "invitacion",
+   "visible": true,
+   "etiqueta": "Club de la iglesia",
+   "titulo": "Unite a Halcones del Rey",
+   "texto": "Campamentos, especialidades, amigos y aventuras con Jesús en el centro.",
+   "chips": [
+    "Aventureros · 6 a 9 años",
+    "Conquistadores · 10 a 15 años",
+    "Sábados · 16:00 a 18:00"
+   ],
+   "boton": {
+    "texto": "Conocé el club →",
+    "url": "https://halconesdelrey.org/"
+   },
+   "logo": "/img/logo-halcones.webp",
+   "logoAlt": "Club Halcones del Rey",
+   "logoEmoji": "🦅",
+   "fondoImagen": "/halcones-campamento.webp",
+   "halcon": true,
+   "colores": {
+    "fondo": "#06402b",
+    "borde": "#022116",
+    "acento": "#f5be1e",
+    "acentoClaro": "#ffd75e",
+    "texto": "#e3f1ea",
+    "botonTexto": "#2a1f05"
+   }
+  },
+  {
+   "id": "iglesia",
+   "tipo": "iglesia",
+   "visible": true,
+   "titulo": "Te esperamos en Lambaré",
+   "texto": "Vení a adorar a Dios con nosotros.",
+   "logo": "/img/logo-iglesia.webp",
+   "logoAlt": "Iglesia Adventista del Séptimo Día · Iglesia de Lambaré",
+   "horarios": [
+    {
+     "dia": "Miércoles",
+     "hora": "19:30 a 20:30"
+    },
+    {
+     "dia": "Sábados",
+     "hora": "9:00 a 12:00"
+    }
+   ],
+   "botones": [
+    {
+     "texto": "Cómo llegar →",
+     "url": "https://maps.app.goo.gl/ZW57YPY1thRyucpE6",
+     "estilo": "primary"
+    },
+    {
+     "texto": "▶ Ver los mensajes de nuestros cultos",
+     "url": "https://www.youtube.com/@Adventistas.LambarePy",
+     "estilo": "ghost"
+    }
+   ]
+  }
+ ],
+ "pie": {
+  "marca": "Rickelisoft",
+  "linea": "Ricardo Vera · Lambaré, Paraguay",
+  "correo": "rickelisoft@gmail.com",
+  "telefono": "+595 994 884 666",
+  "whatsapp": "595994884666",
+  "firma": "Hecho con cariño para la Iglesia Adventista de Lambaré",
+  "enlaces": [
+   {
+    "texto": "Política de privacidad de Arca",
+    "url": "https://ricardovs90.github.io/arca-privacidad/"
+   },
+   {
+    "texto": "GitHub",
+    "url": "https://github.com/RicardoVS90"
+   }
+  ]
+ },
+ "radio": {
+  "mostrar": true,
+  "usarBiblioteca": true,
+  "nombre": "Nuevo Tiempo Paraguay",
+  "frecuencia": "97.9 FM",
+  "logo": "/img/logo-radio.webp",
+  "pagina": "https://www.nuevotiempo.org/en-vivo-radio-paraguay/",
+  "stream": [
+   "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:rntAsuncionPY.smil/playlist.m3u8",
+   "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:rntAsuncionPY.smil/chunklist_b64000_slspa.m3u8"
+  ]
+ }
+}
