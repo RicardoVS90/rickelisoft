@@ -299,6 +299,20 @@
      "visible": true
     },
     {
+     "titulo": "Escuela Sabática Adultos",
+     "tag": "Adultos · Web",
+     "desc": "Lección 1er trimestre Enero-Marzo, con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
+     "img": "/img/escuela-sabatica-adultos.webp",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/escuela-sabatica-2027-1/"
+      }
+     ],
+     "visible": true
+    },
+    {
      "titulo": "InVerso",
      "tag": "Jóvenes · Web",
      "desc": "Los 7 días de cada lección con versículos vivos, juegos y resumen al final.",
