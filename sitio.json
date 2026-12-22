@@ -341,15 +341,15 @@
    "desc": "Escuela Sabática para cada edad.",
    "items": [
     {
-     "titulo": "Escuela Sabática Adultos",
+     "titulo": "Escuela Sabática Adultos 2027",
      "tag": "Adultos · Web",
-     "desc": "La lección trimestral con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
-     "img": "/escuela-sabatica-portada.jpg",
+     "desc": "Lección 1er trimestre Enero-Marzo, con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
+     "img": "/img/escuela-sabatica-adultos.webp",
      "ajuste": "cover",
      "links": [
       {
        "texto": "Abrir",
-       "url": "https://ricardovs90.github.io/escuela-sabatica/"
+       "url": "https://ricardovs90.github.io/escuela-sabatica-2027-1/"
       }
      ],
      "visible": true
