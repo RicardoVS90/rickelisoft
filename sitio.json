@@ -201,12 +201,12 @@
    "tipo": "catalogo",
    "visible": true,
    "enFiltros": true,
-   "titulo": "Apps y juegos",
+   "titulo": "Apps y Juegos",
    "desc": "Para usar en el celular, en la iglesia o en casa.",
    "items": [
     {
      "titulo": "Arca de Juegos Bíblicos",
-     "tag": "Niños · Android y web",
+     "tag": "Android y Web",
      "desc": "Aprendé la Biblia jugando: libros de la Biblia, Diez Mandamientos, versículos, duelos en vivo y desafíos con amigos. Para Aventureros y Conquistadores. Gratis y sin anuncios.",
      "img": "https://ricardovs90.github.io/arca/iconos/compartir.jpg",
      "ajuste": "cover",
@@ -223,8 +223,64 @@
      "visible": true
     },
     {
+     "titulo": "Damas",
+     "tag": "Web",
+     "desc": "El clásico de siempre, ahora en tu celular. Jugá con reglas españolas, brasileñas o inglesas, en tablero de 8×8 o 10×10, contra la computadora  o con otra persona en el mismo teléfono.",
+     "img": "/img/damas.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Jugar en la web",
+       "url": "https://damas.rickelisoft.com"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "El Club De Los Exploradores",
+     "tag": "Web",
+     "desc": "Juego de plataformas: acompañá a Rocky y Ellen en sus aventuras, cuidá la naturaleza y ayudá a los animales. Gratis, desde el celular o la computadora",
+     "img": "/img/el-club-de-los-exploradores.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Jugar en la web",
+       "url": "https://damas.rickelisoft.com"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "Jaque",
+     "tag": "Web",
+     "desc": "Ajedrez en español para jugar desde el celular o la PC. Enfrentá a 40 rivales con personalidad o jugá con un amigo en el mismo equipo.",
+     "img": "/img/jaque.jpeg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Jugar en la web",
+       "url": "https://jaque.rickelisoft.com"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "Peteiha",
+     "tag": "Web",
+     "desc": "El juego de cartas con identidad paraguaya. Creá una sala, pasá el código de 6 números y jugá con hasta 6 personas desde el celular o la PC, sin instalar nada. También podés practicar contra la IA en tres niveles de dificultad.",
+     "img": "/img/peteiha.jpeg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Jugar en la web",
+       "url": "https://peteiha.rickelisoft.com"
+      }
+     ],
+     "visible": true
+    },
+    {
      "titulo": "Votador Interactivo",
-     "tag": "Iglesia · Web",
+     "tag": "Web",
      "desc": "Votación secreta desde el celular para juntas de nombramiento: el organizador carga los nombres, comparte un código y se ve el conteo en vivo.",
      "img": "https://ricardovs90.github.io/votador-interactivo/portada.jpg",
      "ajuste": "cover",
@@ -299,15 +355,15 @@
      "visible": true
     },
     {
-     "titulo": "Escuela Sabática Adultos 2027",
+     "titulo": "Escuela Sabática Adultos",
      "tag": "Adultos · Web",
-     "desc": "Lección 1er trimestre Enero-Marzo, con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
-     "img": "/img/escuela-sabatica-adultos.webp",
+     "desc": "La lección trimestral con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
+     "img": "/escuela-sabatica-portada.jpg",
      "ajuste": "cover",
      "links": [
       {
        "texto": "Abrir",
-       "url": "https://ricardovs90.github.io/escuela-sabatica-2027-1/"
+       "url": "https://ricardovs90.github.io/escuela-sabatica/"
       }
      ],
      "visible": true
