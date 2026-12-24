@@ -411,6 +411,20 @@
      "visible": true
     },
     {
+     "titulo": "Intermedios 1er trimestre 2027",
+     "tag": "Web",
+     "desc": "La gracia de Dios nos da la vida. Elige una lección: cada una tiene la historia ilustrada, juegos, un acertijo, la misión de la semana y a Copito, el corderito que te anima a orar, leer la Biblia y conocer a Dios.",
+     "img": "/img/intermedios-1er-trimestre-2027.jpeg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/intermediarios-2027-1/"
+      }
+     ],
+     "visible": true
+    },
+    {
      "titulo": "Intermedios 4to trimestre 2026",
      "tag": "Web",
      "desc": "Historias ilustradas con escenas para tocar, juegos del versículo y preguntas.",
