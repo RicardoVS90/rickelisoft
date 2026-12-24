@@ -369,7 +369,7 @@
      "visible": true
     },
     {
-     "titulo": "Jovenes",
+     "titulo": "Jovenes 1er trimestre 2027",
      "tag": "Web",
      "desc": "Las 13 lecciones del trimestre: Daniel y Apocalipsis con versículos que se abren al tocarlos, tablas y líneas de tiempo vivas, tus notas, juegos y un resumen al cierre de cada lección.",
      "img": "/img/jovenes.png",
@@ -383,7 +383,7 @@
      "visible": true
     },
     {
-     "titulo": "Jovenes",
+     "titulo": "Jóvenes 4to trimestre 2026",
      "tag": "Web",
      "desc": "Los 7 días de cada lección con versículos vivos, juegos y resumen al final.",
      "img": "https://ricardovs90.github.io/Inverso-Interactivo/portada.png",
@@ -397,8 +397,8 @@
      "visible": true
     },
     {
-     "titulo": "Juveniles",
-     "tag": "Juveniles · Web",
+     "titulo": "Juveniles 4to trimestre 2026",
+     "tag": "Web",
      "desc": "Las lecciones con versículos, juegos y trivias.",
      "img": "https://ricardovs90.github.io/leccion-juveniles/og-image.jpg",
      "ajuste": "cover",
@@ -411,8 +411,8 @@
      "visible": true
     },
     {
-     "titulo": "Intermedios",
-     "tag": "Niños · Web",
+     "titulo": "Intermedios 4to trimestre 2026",
+     "tag": "Web",
      "desc": "Historias ilustradas con escenas para tocar, juegos del versículo y preguntas.",
      "img": "https://ricardovs90.github.io/leccion-Intermedios/img/escena-3-pesebre.jpg",
      "ajuste": "cover",
