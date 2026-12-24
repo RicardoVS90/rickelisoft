@@ -369,8 +369,22 @@
      "visible": true
     },
     {
-     "titulo": "InVerso",
-     "tag": "Jóvenes · Web",
+     "titulo": "Jovenes",
+     "tag": "Web",
+     "desc": "Las 13 lecciones del trimestre: Daniel y Apocalipsis con versículos que se abren al tocarlos, tablas y líneas de tiempo vivas, tus notas, juegos y un resumen al cierre de cada lección.",
+     "img": "/img/jovenes.png",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/Inverso-Interactivo-2027/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "Jovenes",
+     "tag": "Web",
      "desc": "Los 7 días de cada lección con versículos vivos, juegos y resumen al final.",
      "img": "https://ricardovs90.github.io/Inverso-Interactivo/portada.png",
      "ajuste": "cover",
