@@ -337,12 +337,12 @@
    "tipo": "catalogo",
    "visible": true,
    "enFiltros": true,
-   "titulo": "Lecciones interactivas",
-   "desc": "Escuela Sabática para cada edad.",
+   "titulo": "Lecciones De Escuela Sabática",
+   "desc": "",
    "items": [
     {
      "titulo": "Escuela Sabática Adultos 2027",
-     "tag": "Adultos · Web",
+     "tag": "Web",
      "desc": "Lección 1er trimestre Enero-Marzo, con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
      "img": "/img/escuela-sabatica-adultos.webp",
      "ajuste": "cover",
@@ -356,7 +356,7 @@
     },
     {
      "titulo": "Escuela Sabática Adultos",
-     "tag": "Adultos · Web",
+     "tag": "Web",
      "desc": "La lección trimestral con versículos desplegables, resúmenes, espacio para responder, subrayado, Biblia completa y progreso semanal.",
      "img": "/escuela-sabatica-portada.jpg",
      "ajuste": "cover",
@@ -392,6 +392,20 @@
       {
        "texto": "Abrir",
        "url": "https://ricardovs90.github.io/Inverso-Interactivo/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "Juveniles 1er trimestre 2027",
+     "tag": "Web",
+     "desc": "Las lecciones de Escuela Sabática del trimestre, ahora interactivas: versículos para tocar y leer, juegos, trivias y un resumen al final de cada lección. Desde la creación hasta Jacob y su familia.",
+     "img": "/img/juveniles-1er-trimestre-2027.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/leccion-juveniles/"
       }
      ],
      "visible": true
