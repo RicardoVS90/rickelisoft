@@ -397,6 +397,20 @@
      "visible": true
     },
     {
+     "titulo": "Juveniles 1er trimestre 2027",
+     "tag": "Web",
+     "desc": "Las lecciones de Escuela Sabática del trimestre, versículos para tocar y leer, juegos, trivias y un resumen al final de cada lección. Desde la creación hasta Jacob.",
+     "img": "/img/juveniles-1er-trimestre-2027.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/juveniles-2027-1/"
+      }
+     ],
+     "visible": true
+    },
+    {
      "titulo": "Juveniles 4to trimestre 2026",
      "tag": "Web",
      "desc": "Las lecciones con versículos, juegos y trivias.",
