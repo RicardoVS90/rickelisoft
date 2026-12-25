@@ -201,7 +201,7 @@
    "tipo": "catalogo",
    "visible": true,
    "enFiltros": true,
-   "titulo": "Apps y Juegos",
+   "titulo": "Juegos y Apps",
    "desc": "Para usar en el celular, en la iglesia o en casa.",
    "items": [
     {
@@ -299,7 +299,7 @@
    "tipo": "catalogo",
    "visible": true,
    "enFiltros": true,
-   "titulo": "Estudios bíblicos",
+   "titulo": "Estudios Bíblicos y Libros Interactivos",
    "desc": "Tocá cada cita y leé el versículo al instante.",
    "items": [
     {
@@ -340,6 +340,20 @@
       {
        "texto": "Abrir",
        "url": "https://ricardovs90.github.io/eventos-finales/"
+      }
+     ],
+     "visible": true
+    },
+    {
+     "titulo": "El Conflicto de los Siglos",
+     "tag": "Libro · Web",
+     "desc": "El clásico de Elena G. de White, con sus 43 capítulos y el Apéndice, para leer y escuchar desde el celular. Recorre la historia del gran conflicto entre Cristo y Satanás, desde la destrucción de Jerusalén, pasando por la Reforma, hasta la tierra nueva.",
+     "img": "/img/el-conflicto-de-los-siglos.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://conflicto.rickelisoft.com/"
       }
      ],
      "visible": true
