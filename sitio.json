@@ -329,6 +329,20 @@
       }
      ],
      "visible": true
+    },
+    {
+     "titulo": "Eventos Finales",
+     "tag": "Estudios bíblicos · Web",
+     "desc": "Estudiá las profecías de Daniel y Apocalipsis de forma sencilla y visual. Incluye 8 lecciones, 45 símbolos ilustrados y explicados paso a paso, juegos para repasar, versículos al toque.",
+     "img": "/img/eventos-finales.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://ricardovs90.github.io/eventos-finales/"
+      }
+     ],
+     "visible": true
     }
    ]
   },
