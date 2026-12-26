@@ -394,7 +394,7 @@
        "url": "https://ricardovs90.github.io/escuela-sabatica/"
       }
      ],
-     "visible": true
+     "visible": false
     },
     {
      "titulo": "Jovenes 1er trimestre 2027",
@@ -422,7 +422,7 @@
        "url": "https://ricardovs90.github.io/Inverso-Interactivo/"
       }
      ],
-     "visible": true
+     "visible": false
     },
     {
      "titulo": "Juveniles 1er trimestre 2027",
@@ -450,7 +450,7 @@
        "url": "https://ricardovs90.github.io/leccion-juveniles/"
       }
      ],
-     "visible": true
+     "visible": false
     },
     {
      "titulo": "Intermediarios 1er trimestre 2027",
@@ -478,7 +478,7 @@
        "url": "https://ricardovs90.github.io/leccion-Intermedios/"
       }
      ],
-     "visible": true
+     "visible": false
     }
    ]
   },
