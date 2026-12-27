@@ -291,6 +291,28 @@
       }
      ],
      "visible": true
+    },
+    {
+     "titulo": "BookTube7",
+     "tag": "Android-Web",
+     "desc": "",
+     "img": "",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": ""
+      },
+      {
+       "texto": "Versión Web (demo)→",
+       "url": "https://ricardovs90.github.io/booktube7-web/"
+      },
+      {
+       "texto": "Descargar apk (Android)",
+       "url": "https://github.com/RicardoVS90/booktube7-web/releases/latest/download/BookTube7.apk"
+      }
+     ],
+     "visible": true
     }
    ]
   },
