@@ -205,6 +205,20 @@
    "desc": "Para usar en el celular, en la iglesia o en casa.",
    "items": [
     {
+     "titulo": "Alabanzas",
+     "tag": "Web",
+     "desc": "Alabanzas ayuda al ministerio de música a elegir los himnos y canciones del culto. Con un toque sortea una de Himnario, una de Jóvenes y una de Niños, entre las que estén marcadas. ",
+     "img": "/img/alabanzas.jpg",
+     "ajuste": "cover",
+     "links": [
+      {
+       "texto": "Abrir",
+       "url": "https://alabanzas.rickelisoft.com/"
+      }
+     ],
+     "visible": true
+    },
+    {
      "titulo": "Arca de Juegos Bíblicos",
      "tag": "Android y Web",
      "desc": "Aprendé la Biblia jugando: libros de la Biblia, Diez Mandamientos, versículos, duelos en vivo y desafíos con amigos. Para Aventureros y Conquistadores. Gratis y sin anuncios.",
